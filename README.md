@@ -53,4 +53,4 @@ One operator, many machines: who needs a human now, and why.
 
 ## What I Believe
 
-AI is moving into the physical world, and the key enablers are platforms: the data machines learn from, the evals that check them, and the release that puts them to work.
+AI is moving into the physical world, and the key enablers are platforms: the data machines learn from, the evals that check them, the release that puts them to work, and the operational data flywheel that feeds field data back into the next model.
