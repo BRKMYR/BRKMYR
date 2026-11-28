@@ -1,39 +1,54 @@
 # Data & AI Platforms · Spatial Intelligence · Physical AI
 
-### Product strategist and builder in B2B deep tech: data & AI platforms for autonomous vehicles, intelligent machines and systems.
+### Product leader in B2B deep tech: data & AI platforms for autonomous vehicles, intelligent machines and spatial intelligence, from vision to hands-on execution.
 
-Close to a decade in product management. Here I turn where the market and the technology are moving into working prototypes, built like products: a problem worth solving, a system that runs, success criteria set before the result, and evals that say whether it works. Personal work, unrelated to my employment.
+A decade in product management. Here I build independent prototypes with AI coding agents, organized as three platforms and built like products: a problem worth solving, a system that runs, success criteria set before the result, and evals that say whether it works. Personal work, unrelated to my employment.
 
-Most repositories are private; each project is presented as a case study in the **[AI Builder Portfolio](https://brkmyr.com/ai-builder-portfolio/)**.
+Most repositories are private; each platform is presented in the **[AI Builder Portfolio](https://brkmyr.com/ai-builder-portfolio/)**.
 
 ---
 
-## Selected Work
+## [Spatial Intelligence & Agentic AI](https://brkmyr.com/ai-builder-portfolio/#spatial)
 
-| Project | | What it does |
+Ask questions of maps, radar images and 3D cities, and see the evidence behind each answer.
+
+| Reference app | | What it does |
 | :--- | :--- | :--- |
 | **Kartograf** | [GitHub](https://github.com/BRKMYR/kartograf) | Ask a city map a question. A local language model writes spatial SQL over open map data, shows the answer on a map with the SQL behind it, and a 20-question eval says how often it is right. |
-| **Waymax Safety Monitor** | [GitHub](https://github.com/BRKMYR/waymax-safety-monitor) | Which vehicle needs a human now, and why. A risk-ranked dashboard for remote operators of driverless fleets. |
-| **INTENT Operator Console** | Case study | One human stays accountable for several machines, with authorization nothing can bypass and a log of every decision. |
-| **Label Quality Engine** | Case study | Two sensors agree, or a human looks. Makes the line between machine labels and human review a priced decision. |
-| **World Model Benchmark** | Case study | Six metrics against six failure modes, with baselines that validate the harness itself. |
-| **AV Safety Benchmark** | [GitHub](https://github.com/BRKMYR/av-safety-benchmark) | A vendor-neutral safety scorecard for driving planners: 60 scenarios, one composite score. |
+| **SAR Analyst Console** | Case study | Ask a radar image a question, and get a refusal where the physics cannot answer. |
+| **Zurich 3D** (Beta) | Case study | A 3D scene of central Zurich from open geodata, changed by plain-language commands, with a detector scorecard for perception robustness. |
+
+**Stack:** Ollama (Qwen3, Llama 3.1), DuckDB spatial, Overture Maps, kepler.gl, CLIP, Rasterio, GeoPandas, Sentinel-1
+
+## [Reliable AI Systems: Sim & Evals](https://brkmyr.com/ai-builder-portfolio/#evals)
+
+Decide whether a model is ready, with thresholds fixed before the run.
+
+| Reference app | | What it does |
+| :--- | :--- | :--- |
 | **Assurance Gate** | [GitHub](https://github.com/BRKMYR/assurance-gate) | Eval scores in, release decision out. Thresholds are fixed before the run and every claim links to its evidence. |
-| **SAR Intelligence & VLM** | Case study | Ask a radar image a question, and get a refusal where the physics cannot answer. |
-| **iCub Object Recognition** | [GitHub](https://github.com/BRKMYR/icub-visual-recognition) | Master's thesis: a humanoid robot names objects it has never seen. |
+| **AV Safety Benchmark** | [GitHub](https://github.com/BRKMYR/av-safety-benchmark) | A vendor-neutral safety scorecard for driving planners: 60 scenarios, one composite score. |
+| **World Model Benchmark** | Case study | Six metrics against six failure modes, with baselines that validate the harness itself. |
+| **Label Quality Engine** | Case study | Two sensors agree, or a human looks. Makes the line between machine labels and human review a priced decision. |
+
+**Stack:** PyTorch, Inspect, pydantic, numpy, scipy, Clopper Pearson bounds, Grounding DINO, OWLv2, PandaSet, CVAT, UL 4600, SOTIF (ISO 21448)
+
+## [Physical AI Operations](https://brkmyr.com/ai-builder-portfolio/#ops)
+
+One operator, many machines: who needs a human now, and why.
+
+| Reference app | | What it does |
+| :--- | :--- | :--- |
+| **Fleet Safety Monitor** | [GitHub](https://github.com/BRKMYR/waymax-safety-monitor) | Which vehicle needs a human now, and why. A risk-ranked dashboard for remote operators of driverless fleets. |
+| **INTENT Operator Console** | Case study | One human stays accountable for several machines, with authorization nothing can bypass and a log of every decision. |
+
+**Stack:** Waymax (JAX), Waymo Open Motion Dataset, PettingZoo, Gymnasium
 
 ---
 
-## Tech Stack
+**Research:** [iCub Object Recognition](https://github.com/BRKMYR/icub-visual-recognition), Master's thesis: a humanoid robot names objects it has never seen.
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Evals & Release Gates** | pydantic, numpy, scipy, Inspect, Clopper Pearson bounds, UL 4600, SOTIF (ISO 21448) |
-| **Autonomy & Simulation** | Waymax (JAX), Waymo Open Motion Dataset, PettingZoo, Gymnasium |
-| **Perception & Data Engines** | PyTorch, CLIP, Grounding DINO, OWLv2, PandaSet, CVAT |
-| **Agents & Geospatial** | Ollama (Qwen3, Llama 3.1), DuckDB spatial, Overture Maps, kepler.gl |
-| **Earth Observation** | Rasterio, GeoPandas, Sentinel-1 |
-| **Serving** | FastAPI, static HTML on Cloudflare, Hugging Face Spaces |
+**Serving:** FastAPI, static HTML on Cloudflare, Hugging Face Spaces
 
 ---
 
