@@ -17,7 +17,7 @@ Ask questions of maps, radar images and 3D cities, and see the evidence behind e
 | **Kartograf** | [GitHub](https://github.com/BRKMYR/kartograf) | Ask a city map a question. A local language model writes spatial SQL over open map data, shows the answer on a map with the SQL behind it, and a 20-question eval says how often it is right. |
 | **SAR Analyst Console** | Case study | Ask a radar image a question, and get a refusal where the physics cannot answer. |
 | **Zurich 3D** (Beta) | Case study | A 3D scene of central Zurich from open geodata, changed by plain-language commands, with a detector scorecard for perception robustness. |
-| **Semantic Scene Understanding** (Master's thesis, TUM) | [GitHub](https://github.com/BRKMYR/icub-visual-recognition) · [GitHub](https://github.com/BRKMYR/icub-semantic-reasoning) | A humanoid robot recognizes objects it has never seen, combining deep-learning perception with reasoning over an ontology. |
+| **Semantic Scene Understanding** (Master's thesis, TUM) | [Perception](https://github.com/BRKMYR/icub-visual-recognition) · [Reasoning](https://github.com/BRKMYR/icub-semantic-reasoning) | A humanoid robot recognizes objects it has never seen, combining deep-learning perception with reasoning over an ontology. |
 
 **Stack:** Ollama (Qwen3, Llama 3.1), DuckDB spatial, Overture Maps, kepler.gl, CLIP, Rasterio, GeoPandas, Sentinel-1
 
